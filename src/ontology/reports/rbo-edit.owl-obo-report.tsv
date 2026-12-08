@@ -43,7 +43,7 @@ ERROR	deprecated_class_reference	radiation dose	rdfs:subClassOf	nanodosimetric m
 ERROR	deprecated_class_reference	radiation dose	rdfs:subClassOf	specific energy measurement datum
 ERROR	deprecated_class_reference	radiation dose	rdfs:subClassOf	microdosimetric measurement datum
 ERROR	deprecated_class_reference	radiation quality	rdfs:subClassOf	PATO:0001018
-ERROR	deprecated_class_reference	radiation weighting factor	rdfs:subClassOf	OBI:0001909
+ERROR	deprecated_class_reference	radiation weighting factor	rdfs:subClassOf	radiation effect weighting factor
 ERROR	deprecated_class_reference	relative biological effectiveness	rdfs:subClassOf	IAO:0000109
 ERROR	deprecated_class_reference	tissue equivalence	rdfs:subClassOf	PATO:0001018
 ERROR	deprecated_class_reference	blank node	owl:someValuesFrom	radiation dose
@@ -159,6 +159,7 @@ WARN	annotation_whitespace	earth surface radiation environment	IAO:0000115	 The 
 WARN	annotation_whitespace	tissue weighting factor	IAO:0000115	 A numerical multiplier used in radiation protection to represent the relative risk of stochastic biological effects (such as fatal cancer or hereditary damage) from irradiation of a specific organ or tissue compared to the whole body. The effective dose (E),is the sum of the equivalent doses to various tissues multiplied by their respective w sub T values.
 WARN	annotation_whitespace	external radiation exposure	IAO:0000112	 Mice exposed to external radiation from a Sr source.
 WARN	annotation_whitespace	senolytic	IAO:0000115	A senolytic is a type of drug or compound that selectively induces the death, removal or both of senescent cells—cells that have stopped dividing but often remain metabolically active, often secreting inflammatory and harmful molecules. These cells accumulate with age and contribute to aging-related diseases, chronic inflammation, and tissue dysfunction. 
+WARN	annotation_whitespace	quality factor	IAO:0000115	In radiation science, a dimensionless factor developed for purposes of radiation protection and assessing health risks in general terms that accounts for the relative biological effectiveness of different radiations in producing stochastic effects and is used to relate absorbed dose to dose equivalent. 
 WARN	duplicate_exact_synonym	microdosimetry study type	IAO:0000118	
 WARN	duplicate_exact_synonym	microdosimetry assay	IAO:0000118	
 WARN	duplicate_label_synonym	charged particle	IAO:0000118	charged particle
@@ -205,18 +206,6 @@ WARN	missing_definition	dentist	IAO:0000115
 WARN	missing_definition	radiologist	IAO:0000115	
 WARN	missing_definition	risk estimate	IAO:0000115	
 WARN	missing_definition	lifetime risk estimate	IAO:0000115	
-WARN	missing_definition	Physical radiation research infrastructure	IAO:0000115	
-WARN	missing_definition	Digital radiation research infrastructure	IAO:0000115	
-WARN	missing_definition	radiation exposure facility	IAO:0000115	
-WARN	missing_definition	external exposure facility	IAO:0000115	
-WARN	missing_definition	internal exposure facility	IAO:0000115	
-WARN	missing_definition	contaminated site observatory	IAO:0000115	
-WARN	missing_definition	radiation research analytical platform	IAO:0000115	
-WARN	missing_definition	radiation research sample bank	IAO:0000115	
-WARN	missing_definition	radiation epidemiology cohort	IAO:0000115	
-WARN	missing_definition	radiation biology database	IAO:0000115	
-WARN	missing_definition	radiation dosimetry model	IAO:0000115	
-WARN	missing_definition	radiation dosimetry tool	IAO:0000115	
 WARN	missing_definition	track formation	IAO:0000115	
 WARN	missing_definition	SO:0000704	IAO:0000115	
 WARN	missing_definition	UBERON:0000000	IAO:0000115	

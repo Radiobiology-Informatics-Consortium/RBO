@@ -13,9 +13,9 @@
         "val" : "http://creativecommons.org/licenses/by/3.0/"
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
-        "val" : "2026-11-09"
+        "val" : "2026-12-08"
       } ],
-      "version" : "http://purl.obolibrary.org/obo/rbo/releases/2026-11-09/rbo-full.json"
+      "version" : "http://purl.obolibrary.org/obo/rbo/releases/2026-12-08/rbo-full.json"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/APOLLO_SV_00000008",
@@ -169545,6 +169545,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000112",
           "val" : "The samples were exposed to a mixed radiation field consisting of several ions at different energies."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "mixed ionizing radiation"
         } ]
       }
     }, {
@@ -170679,7 +170682,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Irradiation"
@@ -170695,7 +170698,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Accidental irradiation"
@@ -170711,7 +170714,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Planned irradiation"
@@ -170727,7 +170730,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Diagnostic irradiation"
@@ -170743,7 +170746,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Environmental irradiation"
@@ -170759,7 +170762,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Therapeutic irradiation"
@@ -170775,7 +170778,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Accidental man-made radiation exposure"
@@ -170791,7 +170794,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "Exposure to human generated radiation"
@@ -170807,7 +170810,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170820,7 +170823,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170833,7 +170836,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170846,7 +170849,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ],
         "deprecated" : true
       }
@@ -170860,7 +170863,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170873,7 +170876,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170889,7 +170892,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170902,7 +170905,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170918,7 +170921,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170931,7 +170934,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170944,7 +170947,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170957,7 +170960,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170970,7 +170973,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170983,7 +170986,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -170996,7 +170999,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171012,7 +171015,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171028,7 +171031,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171041,7 +171044,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171054,7 +171057,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171067,7 +171070,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171080,7 +171083,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171093,7 +171096,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171106,7 +171109,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171119,7 +171122,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171132,7 +171135,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171145,7 +171148,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171158,7 +171161,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171171,7 +171174,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171184,7 +171187,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171197,7 +171200,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171213,7 +171216,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171229,7 +171232,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171245,7 +171248,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171258,7 +171261,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171271,7 +171274,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171284,7 +171287,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171297,7 +171300,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171310,7 +171313,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171323,7 +171326,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171339,7 +171342,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171352,7 +171355,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171365,7 +171368,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171378,7 +171381,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171391,7 +171394,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171404,7 +171407,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171420,7 +171423,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171433,7 +171436,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171446,7 +171449,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171459,7 +171462,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171475,7 +171478,7 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171488,7 +171491,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171501,7 +171504,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171514,7 +171517,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171527,7 +171530,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171540,7 +171543,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171553,7 +171556,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171566,7 +171569,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171579,7 +171582,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171592,7 +171595,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171605,7 +171608,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171618,7 +171621,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171631,7 +171634,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171644,7 +171647,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171657,7 +171660,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171670,7 +171673,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171683,7 +171686,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171696,7 +171699,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171709,7 +171712,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171722,7 +171725,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171735,7 +171738,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171748,7 +171751,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171761,7 +171764,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171774,7 +171777,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171787,7 +171790,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171800,7 +171803,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171813,7 +171816,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171826,7 +171829,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171839,7 +171842,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171852,7 +171855,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171865,7 +171868,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171878,7 +171881,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171891,7 +171894,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171904,7 +171907,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171917,7 +171920,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171930,7 +171933,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171943,7 +171946,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171956,7 +171959,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171969,7 +171972,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171982,7 +171985,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -171995,7 +171998,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172008,7 +172011,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172021,7 +172024,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172034,7 +172037,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172047,7 +172050,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172060,7 +172063,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172073,7 +172076,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172086,7 +172089,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172099,7 +172102,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172112,7 +172115,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172125,7 +172128,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172138,7 +172141,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172151,7 +172154,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172164,7 +172167,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172177,7 +172180,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172190,7 +172193,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -172203,7 +172206,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174287,17 +174290,28 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00010074",
+      "lbl" : "radiation effect weighting factor",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A dimensionless constant characterizing the dependence of biologic effects on radiation type or tissue type."
+        }
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/RBO_00011000",
       "lbl" : "Physical radiation research infrastructure",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
+        "definition" : {
+          "val" : "A material entity such as physical resources, facilities, or personnel organized to support radiation biology research."
+        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "Primary parent for physical infrastructure assets."
         }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A material entity such as physical resources, facilities, or personnel organized to support radiation biology research."
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174305,13 +174319,15 @@
       "lbl" : "Digital radiation research infrastructure",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
+        "definition" : {
+          "val" : "An information content entity that consists of digital resources, data systems, and models organized to support radiation biology research."
+        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "Primary parent for digital/information infrastructure assets."
         }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "An information content entity that consists of digital resources, data systems, and models organized to support radiation biology research."
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174319,10 +174335,12 @@
       "lbl" : "radiation exposure facility",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A facility specifically designed to provide controlled radiation exposure to biological or physical samples for research purposes."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174330,10 +174348,12 @@
       "lbl" : "external exposure facility",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A radiation exposure facility in which biological or physical samples are irradiated by a radiation source external to the subject, including photon, particle beam, neutron, radon and calibration irradiation systems."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174341,10 +174361,12 @@
       "lbl" : "internal exposure facility",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A radiation exposure facility in which biological subjects are exposed to radionuclides via incorporation routes such as inhalation, ingestion or wound contamination, resulting in internal radiation exposure from incorporated radionuclides."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174352,13 +174374,15 @@
       "lbl" : "contaminated site observatory",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
+        "definition" : {
+          "val" : "A geographically defined area contaminated with radionuclides or naturally occurring radioactive materials (NORM) that is formally designated as a long-term field research site for radioecological investigation."
+        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "Polyhierarchy: child of both Physical Infrastructure and BFO:Site."
         }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A geographically defined area contaminated with radionuclides or naturally occurring radioactive materials (NORM) that is formally designated as a long-term field research site for radioecological investigation."
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174366,10 +174390,12 @@
       "lbl" : "radiation research analytical platform",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A facility providing specialised analytical capabilities including biodosimetry, genomics, proteomics, radiochemistry, in vivo bioassay or imaging used to characterise biological samples or measure radiation-related outcomes in support of radiation biology and radiation protection research."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174377,10 +174403,12 @@
       "lbl" : "radiation research sample bank",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A physical infrastructure for the systematic storage and management of biological or environmental samples related to radiation research."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174388,10 +174416,12 @@
       "lbl" : "radiation epidemiology cohort",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A research infrastructure centered around a defined group of individuals (aggregate of organisms) tracked over time for radiation-related health outcomes."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174399,10 +174429,12 @@
       "lbl" : "radiation biology database",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "An information content entity consisting of structured collections of data related to radiation biology research."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174410,10 +174442,12 @@
       "lbl" : "radiation dosimetry model",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A computational model, simulation code or software application used to calculate radiation doses, model the biological effects of ionising radiation, assess environmental radiation risk, or support radiological emergency response decision-making."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
         } ]
       }
     }, {
@@ -174421,10 +174455,233 @@
       "lbl" : "radiation dosimetry tool",
       "type" : "CLASS",
       "meta" : {
-        "comments" : [ "Paul Schofield" ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+        "definition" : {
           "val" : "A physical infrastructure consisting of devices or instruments used to measure radiation dose."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Paul Schofield"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012000",
+      "lbl" : "radiation protection instrument",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A directive information entity, issued by an authoritative body, that sets out requirements or recommendations for protecting people from exposure to ionising radiation."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "Parent for the legislation, standards and recommendations that contain permissible exposure levels. Instruments are modelled as directive information entities because they contain instructions, following the placement of OBI protocol."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012001",
+      "lbl" : "international recommendation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument issued by an international advisory body that recommends principles and numerical criteria for radiation protection and has no legal force unless adopted into law."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012002",
+      "lbl" : "international safety standard",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument issued by an intergovernmental organisation that sets out safety requirements intended for adoption by its member states."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012003",
+      "lbl" : "supranational legislation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument enacted by a supranational body that is legally binding on its member states."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012004",
+      "lbl" : "national legislation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument enacted under the law-making authority of a single state that is legally enforceable in that state."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012005",
+      "lbl" : "primary statute",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "National legislation on radiation protection that is enacted directly by a national legislature."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012006",
+      "lbl" : "delegated regulation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "National legislation on radiation protection that is made by a government department or regulatory agency under powers granted by a primary statute."
+        },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "secondary legislation"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012007",
+      "lbl" : "national advisory recommendation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument issued by a national advisory body that recommends principles and numerical criteria for radiation protection and has no legal force unless adopted into law."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012008",
+      "lbl" : "approved code of practice or regulatory guide",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument issued by a regulator that describes an accepted way of complying with legislation, without itself being legislation."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "No individuals yet."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012009",
+      "lbl" : "licence or authorisation condition",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument that sets requirements for a specific operator, site or practice as a condition of a licence or authorisation granted by a regulator."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "No individuals yet."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012010",
+      "lbl" : "consensus standard",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument developed by a standards organisation through a consensus process, whose use is voluntary unless it is referenced in legislation or a contract."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "No individuals yet."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012011",
+      "lbl" : "institutional standard",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A radiation protection instrument issued by an organisation that is binding on that organisation's own personnel and activities."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "No individuals yet."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012012",
+      "lbl" : "permissible exposure level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A directive information entity that specifies the maximum dose of ionising radiation that a person may receive in a stated period under a given regulatory or advisory framework."
+        },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "dose limit"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "Scope is ionising radiation only. Each individual represents the set of limits in one instrument taken as a whole, not a separate limit per tissue or category of person."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012013",
+      "lbl" : "statutory permissible exposure level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A permissible exposure level that is set in legislation and is legally enforceable in its jurisdiction."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012014",
+      "lbl" : "advisory permissible exposure level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A permissible exposure level that is recommended by an advisory or standards body and has no legal force unless adopted into law."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174705,10 +174962,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174721,10 +174978,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174737,10 +174994,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174753,10 +175010,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174769,10 +175026,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "multiple ion mixed irradiation study"
@@ -174788,10 +175045,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174804,10 +175061,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174827,10 +175084,10 @@
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174843,10 +175100,10 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174862,10 +175119,10 @@
           "val" : "beam composition"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174881,10 +175138,10 @@
           "val" : "The space radiation field in the solar system consists of particle and electromagnetic radiation from the sun, electromagnetic radiation originating from extra-solar sources, and galactic cosmic radiation."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
+          "val" : "https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         } ]
       }
     }, {
@@ -174901,13 +175158,13 @@
           "val" : "Mark H. Phillips"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "http://orcid.org/0000-0003-4312-9552"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "https://orcid.org/0000-0001-9227-0670"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "https://orcid.org/0000-0003-1741-8297"
@@ -174929,13 +175186,13 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "http://orcid.org/0000-0003-4312-9552"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "https://orcid.org/0000-0001-9227-0670"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "https://orcid.org/0000-0003-1741-8297"
@@ -174954,7 +175211,7 @@
           "val" : "thermal neutron"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "https://www.nrc.gov/reading-rm/basic-ref/glossary/neutron-thermal.html"
@@ -174973,7 +175230,7 @@
           "val" : "epithermal neutron"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263,https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263,https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "https://ns.ph.liv.ac.uk/~ajb/radiometrics/glossary/epithermal_neutron.html"
@@ -174995,7 +175252,7 @@
           "val" : "For uses involving experimentation or radiation therapy, use \"anthropogenic background radiation\" instead. Use this concept to indicate source is a mixture of anthropogenic and naturally occurring (ambient), or unknown or if the discrimination is not sought."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         } ]
       }
     }, {
@@ -175011,7 +175268,7 @@
           "val" : "non-ionizing background radiation"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         } ]
       }
     }, {
@@ -175027,7 +175284,7 @@
           "val" : "anthropogenic non-ionizing background radiation"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         } ]
       }
     }, {
@@ -175043,7 +175300,7 @@
           "val" : "natural non-ionizing background radiation"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         } ]
       }
     }, {
@@ -175056,7 +175313,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "https://doi.org/10.1029/2018JA025940"
@@ -175072,7 +175329,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "SPE"
@@ -175091,7 +175348,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263, https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "https://www.swpc.noaa.gov/phenomena/earths-magnetosphere"
@@ -175193,7 +175450,7 @@
           "val" : "Senolytics work by targeting specific survival pathways that senescent cells rely on, such as the BCL-2 family proteins, PI3K/AKT pathway, or p53-related mechanisms. By eliminating these cells, senolytics have shown potential in improving tissue function, delaying age-related diseases, and enhancing healthspan in preclinical studies."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "http://orcid.org/0000-0002-5111-7263,https://orcid.org/0000-0001-9227-0670"
+          "val" : "https://orcid.org/0000-0002-5111-7263,https://orcid.org/0000-0001-9227-0670"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "See: Lelarge, V., Capelle, R., Oger, F. et al. Senolytics: from pharmacological inhibitors to immunotherapies, a promising future for patients’ treatment. npj Aging 10, 12 (2024). https://doi.org/10.1038/s41514-024-00138-4"
@@ -175483,7 +175740,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "In radiation science, a dimensionless factor developed for purposes of radiation protection and assessing health risks in general terms that accounts for the relative biological effectiveness of different radiations in producing stochastic effects and is used to relate absorbed"
+          "val" : "In radiation science, a dimensionless factor developed for purposes of radiation protection and assessing health risks in general terms that accounts for the relative biological effectiveness of different radiations in producing stochastic effects and is used to relate absorbed dose to dose equivalent. "
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000112",
@@ -292448,6 +292705,459 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012100",
+      "lbl" : "29 CFR 1910.1096 Ionizing radiation",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The United States federal occupational safety and health standard for ionising radiation, which sets quarterly occupational dose limits (Table G-18) for workplaces whose radiation sources are not regulated by another federal agency."
+        },
+        "comments" : [ "Issuing body: Occupational Safety and Health Administration (OSHA), US Department of Labor. Jurisdiction: United States." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "OSHA Ionizing Radiation standard"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 29, Part 1910, Subpart Z, section 1910.1096"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/section-1910.1096"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012101",
+      "lbl" : "10 CFR Part 20 Standards for Protection Against Radiation",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The United States federal regulation that sets radiation protection standards, including occupational and public dose limits, for activities licensed by the Nuclear Regulatory Commission."
+        },
+        "comments" : [ "Issuing body: US Nuclear Regulatory Commission (NRC). Jurisdiction: United States." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "10 CFR 20"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 10, Chapter I, Part 20"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.ecfr.gov/current/title-10/chapter-I/part-20"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012102",
+      "lbl" : "10 CFR Part 835 Occupational Radiation Protection",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The United States federal regulation that sets radiation protection standards, limits and programme requirements for protecting individuals from ionising radiation resulting from Department of Energy activities."
+        },
+        "comments" : [ "Issuing body: US Department of Energy (DOE). Jurisdiction: United States (DOE activities)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "10 CFR 835"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 10, Chapter III, Part 835"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.ecfr.gov/current/title-10/chapter-III/part-835"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012103",
+      "lbl" : "Council Directive 2013/59/Euratom",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The European Union directive of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation, which member states are required to transpose into national law."
+        },
+        "comments" : [ "Issuing body: Council of the European Union. Jurisdiction: member states of the European Atomic Energy Community." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "Euratom BSS"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "Euratom Basic Safety Standards Directive"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Council Directive 2013/59/Euratom, OJ L 13, 17.1.2014, p. 1"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://eur-lex.europa.eu/eli/dir/2013/59/oj"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012104",
+      "lbl" : "Ionising Radiations Regulations 2017",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The regulations made under the Health and Safety at Work etc. Act 1974 that govern work with ionising radiation in Great Britain, including dose limits for employees, trainees and other persons."
+        },
+        "comments" : [ "Issuing body: Secretary of State, on proposals from the Health and Safety Executive and the Office for Nuclear Regulation. Jurisdiction: Great Britain (Northern Ireland has corresponding regulations, SR 2017/229)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "IRR17"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "SI 2017/1075"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "The Ionising Radiations Regulations 2017, SI 2017/1075"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.legislation.gov.uk/uksi/2017/1075/contents"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012105",
+      "lbl" : "German Radiation Protection Act",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The German federal act of 27 June 2017 on protection against the harmful effects of ionising radiation, which sets dose limits for occupationally exposed persons and for the public."
+        },
+        "comments" : [ "Issuing body: German federal legislature. Jurisdiction: Germany." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "Strahlenschutzgesetz"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "StrlSchG"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Strahlenschutzgesetz vom 27. Juni 2017 (BGBl. I S. 1966), sections 77, 78 and 80"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.gesetze-im-internet.de/strlschg/"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012106",
+      "lbl" : "Regulation on Prevention of Ionizing Radiation Hazards",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The Japanese ministerial regulation made under the Industrial Safety and Health Act that requires employers to protect workers from ionising radiation, including limits on workers' exposure dose."
+        },
+        "comments" : [ "Issuing body: Ministry of Labour (now Ministry of Health, Labour and Welfare). Jurisdiction: Japan. The linked English translation is of the 2015 version and may not include later amendments." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "Ionizing Radiation Ordinance"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "Ordinance on Prevention of Ionizing Radiation Hazards"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Ministry of Labour Order No. 41 of 30 September 1972 (Japan)"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.japaneselawtranslation.go.jp/en/laws/view/2865/en"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012107",
+      "lbl" : "Radiation Protection Regulations (Canada)",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The Canadian regulations made under the Nuclear Safety and Control Act that set radiation protection requirements for licensees, including effective and equivalent dose limits."
+        },
+        "comments" : [ "Issuing body: Canadian Nuclear Safety Commission (CNSC). Jurisdiction: Canada." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "SOR/2000-203"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Radiation Protection Regulations, SOR/2000-203"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2000-203/"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012108",
+      "lbl" : "ICRP Publication 103",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The 2007 Recommendations of the International Commission on Radiological Protection, which set out the system of radiological protection, including recommended dose limits for occupational and public exposure."
+        },
+        "comments" : [ "Issuing body: International Commission on Radiological Protection (ICRP). Jurisdiction: international. The recommended occupational limit for the lens of the eye was revised in 2011 (ICRP Statement on Tissue Reactions; ICRP Publication 118)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "2007 Recommendations of the ICRP"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "ICRP, 2007. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann. ICRP 37 (2-4)"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://www.icrp.org/publication.asp?id=ICRP%20Publication%20103"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012109",
+      "lbl" : "IAEA General Safety Requirements Part 3",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The International Basic Safety Standards for radiation protection and the safety of radiation sources, published by the International Atomic Energy Agency in 2014 and jointly sponsored by seven other international organisations."
+        },
+        "comments" : [ "Issuing body: International Atomic Energy Agency (IAEA). Jurisdiction: international." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "GSR Part 3"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "International Basic Safety Standards"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "IAEA, 2014. Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards. IAEA Safety Standards Series No. GSR Part 3"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://doi.org/10.61092/iaea.u2pu-60vm"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012110",
+      "lbl" : "NCRP Report No. 180",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The 2018 radiation protection guidance for the United States from the National Council on Radiation Protection and Measurements, which recommends numeric protection criteria for managing dose to individuals."
+        },
+        "comments" : [ "Issuing body: National Council on Radiation Protection and Measurements (NCRP). Jurisdiction: United States." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "NCRP 180"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "NCRP, 2018. Management of Exposure to Ionizing Radiation: Radiation Protection Guidance for the United States (2018). NCRP Report No. 180"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://ncrponline.org/shop/reports/report-no-180-management-of-exposure-to-ionizing-radiation-radiation-protection-guidance-for-the-united-states-2018-2018/"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012200",
+      "lbl" : "OSHA permissible exposure limit",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The occupational limits on dose from ionising radiation set by the US Occupational Safety and Health Administration in 29 CFR 1910.1096."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "OSHA PEL"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "PEL"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 29, Part 1910, Subpart Z, section 1910.1096"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012201",
+      "lbl" : "NRC occupational dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The occupational dose limits set by the US Nuclear Regulatory Commission in 10 CFR Part 20 for activities that it licenses."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 10, Chapter I, Part 20"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012202",
+      "lbl" : "DOE occupational dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The occupational dose limits set by the US Department of Energy in 10 CFR Part 835 for its own activities."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Code of Federal Regulations, Title 10, Chapter III, Part 835"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012203",
+      "lbl" : "Euratom Basic Safety Standards dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The dose limits for occupational and public exposure laid down in Council Directive 2013/59/Euratom."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Council Directive 2013/59/Euratom, OJ L 13, 17.1.2014, p. 1"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012204",
+      "lbl" : "Ionising Radiations Regulations 2017 dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The dose limits for employees, trainees and other persons set by the Ionising Radiations Regulations 2017 in Great Britain."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "IRR17 dose limits"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "The Ionising Radiations Regulations 2017, SI 2017/1075"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012205",
+      "lbl" : "German Radiation Protection Act dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The dose limits for occupationally exposed persons and for the public set by the German Radiation Protection Act."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Strahlenschutzgesetz vom 27. Juni 2017 (BGBl. I S. 1966), sections 77, 78 and 80"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012206",
+      "lbl" : "Japanese Regulation on Prevention of Ionizing Radiation Hazards dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The limits on workers' exposure dose set by the Japanese Regulation on Prevention of Ionizing Radiation Hazards."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Ministry of Labour Order No. 41 of 30 September 1972 (Japan)"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012207",
+      "lbl" : "Canadian Radiation Protection Regulations dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The effective and equivalent dose limits set by the Canadian Radiation Protection Regulations."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "Radiation Protection Regulations, SOR/2000-203"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012208",
+      "lbl" : "ICRP recommended dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The dose limits for occupational and public exposure recommended by the International Commission on Radiological Protection in ICRP Publication 103."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "ICRP, 2007. The 2007 Recommendations of the International Commission on Radiological Protection. ICRP Publication 103. Ann. ICRP 37 (2-4)"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012209",
+      "lbl" : "IAEA Basic Safety Standards dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The dose limits for occupational and public exposure specified in IAEA General Safety Requirements Part 3."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "IAEA, 2014. Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards. IAEA Safety Standards Series No. GSR Part 3"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RBO_00012210",
+      "lbl" : "NCRP recommended dose limits",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The numeric protection criteria for occupational and public exposure recommended by the National Council on Radiation Protection and Measurements in NCRP Report No. 180."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "https://orcid.org/0000-0002-5111-7263"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "NCRP, 2018. Management of Exposure to Ionizing Radiation: Radiation Protection Guidance for the United States (2018). NCRP Report No. 180"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/RBO_00120000",
       "lbl" : "CIRIL",
       "type" : "INDIVIDUAL",
@@ -359142,7 +359852,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00010015",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0001909"
+      "obj" : "http://purl.obolibrary.org/obo/PATO_0001018"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00010016",
       "pred" : "is_a",
@@ -359366,6 +360076,10 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00010073",
       "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00010074"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00010074",
+      "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0001909"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00011000",
@@ -359439,6 +360153,66 @@
       "sub" : "http://purl.obolibrary.org/obo/RBO_00011011",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/RBO_00011000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012000",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012001",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012002",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012003",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012004",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012005",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012004"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012006",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012004"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012007",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012008",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012009",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012010",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012011",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012012",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012013",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012012"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012014",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012012"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00015000",
       "pred" : "is_a",
@@ -359738,7 +360512,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_010018",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0001909"
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00010074"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_010019",
       "pred" : "is_a",
@@ -398542,6 +399316,94 @@
       "pred" : "type",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0302889"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012100",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012101",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012102",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012103",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012003"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012104",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012105",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012005"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012106",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012107",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012006"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012108",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012001"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012109",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012002"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012110",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012007"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012200",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012201",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012202",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012203",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012204",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012205",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012206",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012207",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012013"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012208",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012014"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012209",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012014"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012210",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012014"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/RBO_00120000",
       "pred" : "type",
       "obj" : "http://purl.obolibrary.org/obo/RBO_00011003"
@@ -400957,6 +401819,50 @@
       "sub" : "http://purl.obolibrary.org/obo/OBI_0000783",
       "pred" : "http://purl.obolibrary.org/obo/IAO_0000136",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000781"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012200",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012100"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012201",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012101"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012202",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012102"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012203",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012103"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012204",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012104"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012205",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012105"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012206",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012106"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012207",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012107"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012208",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012108"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012209",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012109"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RBO_00012210",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",
+      "obj" : "http://purl.obolibrary.org/obo/RBO_00012110"
     }, {
       "sub" : "https://www.wikidata.org/wiki/Q715269",
       "pred" : "http://purl.obolibrary.org/obo/BFO_0000050",

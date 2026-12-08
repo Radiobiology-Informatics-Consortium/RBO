@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://purl.obolibrary.org/obo/rbo/components/RBO_exposure_level_class_v2.owl#"
+     xml:base="http://purl.obolibrary.org/obo/rbo/components/RBO_exposure_level_class_v2.owl"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
+    <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/rbo/components/RBO_exposure_level_class_v2.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000116 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000116"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000117 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000117"/>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasExactSynonym -->
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000033 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000033"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012000 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012000">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
+        <obo:IAO_0000115>A directive information entity, issued by an authoritative body, that sets out requirements or recommendations for protecting people from exposure to ionising radiation.</obo:IAO_0000115>
+        <obo:IAO_0000116>Parent for the legislation, standards and recommendations that contain permissible exposure levels. Instruments are modelled as directive information entities because they contain instructions, following the placement of OBI protocol.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>radiation protection instrument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012001 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012001">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument issued by an international advisory body that recommends principles and numerical criteria for radiation protection and has no legal force unless adopted into law.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>international recommendation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012002 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012002">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument issued by an intergovernmental organisation that sets out safety requirements intended for adoption by its member states.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>international safety standard</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012003 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012003">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument enacted by a supranational body that is legally binding on its member states.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>supranational legislation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012004 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012004">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument enacted under the law-making authority of a single state that is legally enforceable in that state.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>national legislation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012005 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012005">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012004"/>
+        <obo:IAO_0000115>National legislation on radiation protection that is enacted directly by a national legislature.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>primary statute</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012006 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012006">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012004"/>
+        <obo:IAO_0000115>National legislation on radiation protection that is made by a government department or regulatory agency under powers granted by a primary statute.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <oboInOwl:hasExactSynonym>secondary legislation</oboInOwl:hasExactSynonym>
+        <rdfs:label>delegated regulation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012007 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012007">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument issued by a national advisory body that recommends principles and numerical criteria for radiation protection and has no legal force unless adopted into law.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>national advisory recommendation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012008 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument issued by a regulator that describes an accepted way of complying with legislation, without itself being legislation.</obo:IAO_0000115>
+        <obo:IAO_0000116>No individuals yet.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>approved code of practice or regulatory guide</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012009 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012009">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument that sets requirements for a specific operator, site or practice as a condition of a licence or authorisation granted by a regulator.</obo:IAO_0000115>
+        <obo:IAO_0000116>No individuals yet.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>licence or authorisation condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012010 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012010">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument developed by a standards organisation through a consensus process, whose use is voluntary unless it is referenced in legislation or a contract.</obo:IAO_0000115>
+        <obo:IAO_0000116>No individuals yet.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>consensus standard</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012011 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012011">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012000"/>
+        <obo:IAO_0000115>A radiation protection instrument issued by an organisation that is binding on that organisation&apos;s own personnel and activities.</obo:IAO_0000115>
+        <obo:IAO_0000116>No individuals yet.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>institutional standard</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012012 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012012">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
+        <obo:IAO_0000115>A directive information entity that specifies the maximum dose of ionising radiation that a person may receive in a stated period under a given regulatory or advisory framework.</obo:IAO_0000115>
+        <obo:IAO_0000116>Scope is ionising radiation only. Each individual represents the set of limits in one instrument taken as a whole, not a separate limit per tissue or category of person.</obo:IAO_0000116>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <oboInOwl:hasExactSynonym>dose limit</oboInOwl:hasExactSynonym>
+        <rdfs:label>permissible exposure level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012013 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012013">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012012"/>
+        <obo:IAO_0000115>A permissible exposure level that is set in legislation and is legally enforceable in its jurisdiction.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>statutory permissible exposure level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RBO_00012014 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00012014">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00012012"/>
+        <obo:IAO_0000115>A permissible exposure level that is recommended by an advisory or standards body and has no legal force unless adopted into law.</obo:IAO_0000115>
+        <obo:IAO_0000117>https://orcid.org/0000-0002-5111-7263</obo:IAO_0000117>
+        <rdfs:label>advisory permissible exposure level</rdfs:label>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

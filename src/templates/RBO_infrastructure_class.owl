@@ -6,8 +6,7 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-     xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/rbo/components/RBO_infrastructure_class.owl"/>
     
 
@@ -23,15 +22,21 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/IAO_0000116 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000116"/>
     
 
 
-    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+    <!-- http://purl.obolibrary.org/obo/IAO_0000117 -->
 
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000117"/>
     
 
 
@@ -86,10 +91,10 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011000">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
+        <obo:IAO_0000115>A material entity such as physical resources, facilities, or personnel organized to support radiation biology research.</obo:IAO_0000115>
         <obo:IAO_0000116>Primary parent for physical infrastructure assets.</obo:IAO_0000116>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>Physical radiation research infrastructure</rdfs:label>
-        <skos:definition>A material entity such as physical resources, facilities, or personnel organized to support radiation biology research.</skos:definition>
     </owl:Class>
     
 
@@ -98,10 +103,10 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011001">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <obo:IAO_0000115>An information content entity that consists of digital resources, data systems, and models organized to support radiation biology research.</obo:IAO_0000115>
         <obo:IAO_0000116>Primary parent for digital/information infrastructure assets.</obo:IAO_0000116>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>Digital radiation research infrastructure</rdfs:label>
-        <skos:definition>An information content entity that consists of digital resources, data systems, and models organized to support radiation biology research.</skos:definition>
     </owl:Class>
     
 
@@ -111,9 +116,9 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011002">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ENVO_03501288"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011000"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A facility specifically designed to provide controlled radiation exposure to biological or physical samples for research purposes.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation exposure facility</rdfs:label>
-        <skos:definition>A facility specifically designed to provide controlled radiation exposure to biological or physical samples for research purposes.</skos:definition>
     </owl:Class>
     
 
@@ -122,9 +127,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011003">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011002"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A radiation exposure facility in which biological or physical samples are irradiated by a radiation source external to the subject, including photon, particle beam, neutron, radon and calibration irradiation systems.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>external exposure facility</rdfs:label>
-        <skos:definition>A radiation exposure facility in which biological or physical samples are irradiated by a radiation source external to the subject, including photon, particle beam, neutron, radon and calibration irradiation systems.</skos:definition>
     </owl:Class>
     
 
@@ -133,9 +138,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011004">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011002"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A radiation exposure facility in which biological subjects are exposed to radionuclides via incorporation routes such as inhalation, ingestion or wound contamination, resulting in internal radiation exposure from incorporated radionuclides.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>internal exposure facility</rdfs:label>
-        <skos:definition>A radiation exposure facility in which biological subjects are exposed to radionuclides via incorporation routes such as inhalation, ingestion or wound contamination, resulting in internal radiation exposure from incorporated radionuclides.</skos:definition>
     </owl:Class>
     
 
@@ -144,10 +149,10 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011005">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011000"/>
+        <obo:IAO_0000115>A geographically defined area contaminated with radionuclides or naturally occurring radioactive materials (NORM) that is formally designated as a long-term field research site for radioecological investigation.</obo:IAO_0000115>
         <obo:IAO_0000116>Polyhierarchy: child of both Physical Infrastructure and BFO:Site.</obo:IAO_0000116>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>contaminated site observatory</rdfs:label>
-        <skos:definition>A geographically defined area contaminated with radionuclides or naturally occurring radioactive materials (NORM) that is formally designated as a long-term field research site for radioecological investigation.</skos:definition>
     </owl:Class>
     
 
@@ -157,9 +162,9 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011006">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000027"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011000"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A facility providing specialised analytical capabilities including biodosimetry, genomics, proteomics, radiochemistry, in vivo bioassay or imaging used to characterise biological samples or measure radiation-related outcomes in support of radiation biology and radiation protection research.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation research analytical platform</rdfs:label>
-        <skos:definition>A facility providing specialised analytical capabilities including biodosimetry, genomics, proteomics, radiochemistry, in vivo bioassay or imaging used to characterise biological samples or measure radiation-related outcomes in support of radiation biology and radiation protection research.</skos:definition>
     </owl:Class>
     
 
@@ -169,9 +174,9 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011007">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000616"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011000"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A physical infrastructure for the systematic storage and management of biological or environmental samples related to radiation research.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation research sample bank</rdfs:label>
-        <skos:definition>A physical infrastructure for the systematic storage and management of biological or environmental samples related to radiation research.</skos:definition>
     </owl:Class>
     
 
@@ -180,9 +185,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011001"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A research infrastructure centered around a defined group of individuals (aggregate of organisms) tracked over time for radiation-related health outcomes.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation epidemiology cohort</rdfs:label>
-        <skos:definition>A research infrastructure centered around a defined group of individuals (aggregate of organisms) tracked over time for radiation-related health outcomes.</skos:definition>
     </owl:Class>
     
 
@@ -191,9 +196,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011009">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011001"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>An information content entity consisting of structured collections of data related to radiation biology research.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation biology database</rdfs:label>
-        <skos:definition>An information content entity consisting of structured collections of data related to radiation biology research.</skos:definition>
     </owl:Class>
     
 
@@ -202,9 +207,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011001"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A computational model, simulation code or software application used to calculate radiation doses, model the biological effects of ionising radiation, assess environmental radiation risk, or support radiological emergency response decision-making.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation dosimetry model</rdfs:label>
-        <skos:definition>A computational model, simulation code or software application used to calculate radiation doses, model the biological effects of ionising radiation, assess environmental radiation risk, or support radiological emergency response decision-making.</skos:definition>
     </owl:Class>
     
 
@@ -214,9 +219,9 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/RBO_00011011">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0001300"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/RBO_00011000"/>
-        <rdfs:comment>Paul Schofield</rdfs:comment>
+        <obo:IAO_0000115>A physical infrastructure consisting of devices or instruments used to measure radiation dose.</obo:IAO_0000115>
+        <obo:IAO_0000117>Paul Schofield</obo:IAO_0000117>
         <rdfs:label>radiation dosimetry tool</rdfs:label>
-        <skos:definition>A physical infrastructure consisting of devices or instruments used to measure radiation dose.</skos:definition>
     </owl:Class>
 </rdf:RDF>
 
