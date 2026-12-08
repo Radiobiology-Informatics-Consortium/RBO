@@ -11,6 +11,7 @@ exclude_tautologies: structural
 export_formats:
 - owl
 - json
+- obo
 import_group:
   products:
   - id: ro
