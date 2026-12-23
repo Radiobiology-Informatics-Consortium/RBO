@@ -2,6 +2,10 @@ title: Radiation Biology Ontology
 id: rbo
 github_org: Radiobiology-Informatics-Consortium
 repo: RBO
+git_main_branch: master
+manage_import_declarations: false
+workflows:
+- qc
 allow_equivalents: all
 description: None
 license: https://creativecommons.org/licenses/unspecified
@@ -51,20 +55,21 @@ import_group:
     module_type: custom
     is_large: TRUE
     mirror_from: https://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
-obo_format_options: ''
 primary_release: full
-reasoner: ELK
 release_artefacts:
 - full
 - base
 robot_java_args: '-Xmx16G'
-robot_report:
-  custom_profile: false
-  fail_on: null
-  report_on:
-  - edit
-  - rbo.owl
-  use_labels: true
+robot:
+  obo_format_options: ''
+  reasoner: ELK
+  report:
+    custom_profile: false
+    fail_on: null
+    report_on:
+    - edit
+    - rbo.owl
+    use_labels: true
 uribase: http://purl.obolibrary.org/obo
 use_dosdps: false
 components:

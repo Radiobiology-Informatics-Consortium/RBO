@@ -1,3 +1,6 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
 semantic.cache
 bin/
@@ -6,10 +9,34 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
 
+.github/token.txt
+
+/rbo.owl
+/rbo.obo
+/rbo.json
+/rbo.db
+/rbo-base.*
+/rbo-basic.*
+/rbo-full.*
+/rbo-simple.*
+/rbo-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
+
+src/ontology/mirror
+src/ontology/mirror/*
+src/ontology/reports/*
+!src/ontology/reports/release-diff.md
 src/ontology/rbo.owl
 src/ontology/rbo.obo
 src/ontology/rbo.json
+src/ontology/rbo.db
 src/ontology/rbo-base.*
 src/ontology/rbo-basic.*
 src/ontology/rbo-full.*
@@ -23,10 +50,16 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-rbo-edit.owl
+src/ontology/rbo-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
+!src/ontology/tmp/.gitkeep
 !src/ontology/tmp/README.md
+
+src/ontology/run.sh.conf
+src/ontology/run.sh.env
 
 src/ontology/imports/*_terms_combined.txt
 
@@ -34,13 +67,20 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+
+
+
+
+
+
 src/ontology/rbo-edit.owl.orig
 *.bak
 src/templates/RBO_terms.template
 key
 *.pem
 
-src/ontology/mirror
 RBO_nuclei.xlsx
 src/ontology/imports/bfo_import.owl
 src/ontology/imports/chebi_import.owl
