@@ -6,6 +6,13 @@
 
 ##################### CUSTOM IMPORTS#########
 
+# Since ODK 1.7 the mirror rules only exist with MIR=true, so these
+# rules must not be defined when imports are not being refreshed.
+ifeq ($(IMP),true)
+# ODK 1.7 no longer provides this rule; the custom rules below use it.
+$(IMPORTDIR)/%_terms_combined.txt: $(IMPORTSEED) $(IMPORTDIR)/%_terms.txt
+	cat $^ | grep -v ^# | sort | uniq > $@
+
 imports/chebi_import.owl: mirror/chebi.owl imports/chebi_terms_combined.txt
 	if [ $(IMP) = true ]; then $(ROBOT) extract -i $< -T imports/chebi_terms_combined.txt --force true --method BOT \
 			annotate --ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) --output $@.tmp.owl && mv $@.tmp.owl $@; fi
@@ -102,6 +109,7 @@ imports/slso_import.owl: mirror/slso.owl imports/slso_terms_combined.txt
 	remove --select "<http://purl.obolibrary.org/obo/RBO_*>" \
     query --update ../sparql/inject-subset-declaration.ru \
     annotate --ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) --output $@.tmp.owl && mv $@.tmp.owl $@; fi
+endif # IMP=true
 
 
 #########################################
